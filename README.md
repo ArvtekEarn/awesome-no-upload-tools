@@ -67,6 +67,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 
 ## File conversion
 
+- [clip-convert](https://arvtekearn.github.io/clip-convert/) 🟢: converts a Clip Studio Paint .clip file to a layered PSD, a flat PNG or one PNG per layer.
 - [VERT](https://vert.sh) 🟢: converts images, audio and documents between hundreds of formats with WebAssembly, on your device. **Video is the exception:** the official site converts video on its server, unless you host VERT yourself. AGPL-3.0.
 
 ## Audio
