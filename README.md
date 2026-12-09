@@ -44,6 +44,7 @@ Open source is marked 🟢. Works offline after the first load is marked ✈️.
 ## Images and photos
 
 - [miniPaint](https://viliusle.github.io/miniPaint/) 🟢: a layered image editor with filters, crop and drawing tools that opens PNG, JPG, WEBP, GIF and TIFF. Its README says nothing is sent to a server. MIT (per the README).
+- [Photo Dates Back](https://arvtekearn.github.io/photo-dates-back/) 🟢: puts the real date, time and place back into the photos and videos of an Instagram, Facebook or Google Photos Takeout download, from the JSON files that come with it.
 - [Squoosh](https://squoosh.app) 🟢 ✈️: Google Chrome Labs' image compressor. It compares codecs side by side and processes images locally with WebAssembly.
 - [Photopea](https://www.photopea.com) ✈️: a full layered photo editor that opens PSD, XCF, Sketch and more. Its terms say opened files are processed on your own hardware. Its privacy terms don't cover the newer AI features, so treat those separately.
 - [Cromagnon Image Studio](https://cromagnon.app/studios/image-studio) ✈️: light, colour, curves and HSL, crop, resize, compress and convert to WEBP or AVIF, with batch export. Masks and background removal run on the device.
